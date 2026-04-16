@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find ~/.claude -path *mempalace* -type f)",
+      "Bash(python3 -m mempalace.mcp_server --help)",
+      "Bash(python3 -c \"import mempalace\")",
+      "Bash(pip3 install:*)",
+      "WebSearch",
+      "mcp__plugin_mempalace_mempalace__mempalace_diary_write",
+      "Bash(gh auth:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
